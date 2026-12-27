@@ -1,5 +1,9 @@
 # Enterprise-CRAG: Corrective RAG with LangGraph
 
+[![Live Demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://enterprise-crag-j3r6wqfszrsddjxrrjvcxz.streamlit.app/)
+
+🚀 **Live App:** https://enterprise-crag-j3r6wqfszrsddjxrrjvcxz.streamlit.app/
+
 > **Level 3** of a progressive RAG series — a production-grade **Corrective Retrieval-Augmented Generation** system combining LangGraph orchestration, ChromaDB semantic search, SQLite CRM analytics, and an adaptive quality-control pipeline with hallucination detection and semantic caching.
 
 ## Architecture
